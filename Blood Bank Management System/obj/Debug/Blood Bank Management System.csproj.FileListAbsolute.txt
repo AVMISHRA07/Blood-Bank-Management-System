@@ -1,0 +1,26 @@
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\bin\Debug\Blood Bank Management System.exe.config
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\bin\Debug\Blood Bank Management System.exe
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\bin\Debug\Blood Bank Management System.pdb
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\bin\Debug\Bunifu_UI_v1.5.3.dll
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\bin\Debug\Guna.UI.dll
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.csproj.AssemblyReference.cache
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.csproj.SuggestedBindingRedirects.cache
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.BloodStock.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.BloodTransfert.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Dashboard.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Donor.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Login.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Mainform.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Patient.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Splash.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Properties.Resources.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.ViewDonor.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.ViewPatients.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.csproj.GenerateResource.cache
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.csproj.CoreCompileInputs.cache
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.csproj.CopyComplete
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.exe
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood Bank Management System.pdb
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.DonateBlood.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.Employee.resources
+C:\Users\Atul Mishra\source\repos\Blood Bank Management System\Blood Bank Management System\obj\Debug\Blood_Bank_Management_System.AdminLogin.resources
